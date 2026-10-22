@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+
+contact_links:
+  - name: Read the FAQ first
+    url: https://github.com/facetshelf/feedback/blob/main/docs/faq.md
+    about: Most "how do I ..." questions are answered there.
+
+  - name: Report a security vulnerability
+    url: https://github.com/facetshelf/feedback/blob/main/SECURITY.md
+    about: Please do not open a public issue for security problems.
+
+  - name: Accounts, billing, copyright, business
+    url: https://www.facetshelf.com/contact
+    about: Non-technical matters are handled by email, not in this issue tracker.

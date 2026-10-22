@@ -1,0 +1,64 @@
+name: Feature request
+description: Suggest something FacetShelf should do, or do better
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Feature requests are read and recorded, but they are **not a schedule and not a
+        promise**. If something is planned, we will say so explicitly on the issue.
+
+        Please describe the **problem**, not only the solution — the underlying problem
+        often has a better answer than the first idea.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The task or reading workflow that is currently awkward or impossible.
+      placeholder: |
+        When I ...
+        I want to ...
+        Right now I have to ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: How would you like it to work?
+      description: Optional. If you have a concrete idea, describe it here.
+    validations:
+      required: false
+
+  - type: textarea
+    id: workaround
+    attributes:
+      label: How do you handle it today?
+      description: Any workaround, even an ugly one, tells us how much the problem actually costs you.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of FacetShelf is this about?
+      options:
+        - Reading / the reader
+        - Library / bookshelf / tags
+        - Translation
+        - AI assistant
+        - Uploading books / formats
+        - Account and settings
+        - Something else / not sure
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have searched the existing issues and did not find the same request.
+          required: true
