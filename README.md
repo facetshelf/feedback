@@ -1,5 +1,7 @@
 # FacetShelf
 
+**English** · [简体中文](README.zh-CN.md)
+
 **A multilingual reading platform with AI assistance.**
 
 > **This repository hosts documentation and the issue tracker only.**
