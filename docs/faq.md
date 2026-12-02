@@ -23,7 +23,7 @@ FacetShelf is currently in open beta. Pricing has not been announced.
 
 ## Which book formats can I upload?
 
-EPUB, MOBI, PDF and TXT. See [supported-formats.md](supported-formats.md).
+EPUB, MOBI, AZW3, PDF and TXT. See [supported-formats.md](supported-formats.md).
 
 ## Which browsers are supported?
 

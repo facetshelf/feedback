@@ -24,7 +24,7 @@ Ask questions about a book and get answers built from a search over that book's 
 
 ## Supported formats
 
-EPUB · MOBI · PDF · TXT
+EPUB · MOBI · AZW3 · PDF · TXT
 
 See [docs/supported-formats.md](docs/supported-formats.md) for details.
 

@@ -24,7 +24,7 @@
 
 ## 支持的格式
 
-EPUB · MOBI · PDF · TXT
+EPUB · MOBI · AZW3 · PDF · TXT
 
 详细说明见 [docs/supported-formats.md](docs/supported-formats.md)。
 
