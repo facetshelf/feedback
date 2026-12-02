@@ -43,7 +43,7 @@ English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Français �
 | Report a bug | [Open a bug report](https://github.com/facetshelf/feedback/issues/new?template=bug_report.yml) |
 | Suggest a feature | [Open a feature request](https://github.com/facetshelf/feedback/issues/new?template=feature_request.yml) |
 | Report a **security** problem | Read [SECURITY.md](SECURITY.md) — **do not** open a public issue |
-| Ask how to use something | Read [docs/faq.md](docs/faq.md) first |
+| Ask how to use something | Read the [FacetShelf Help Center](https://help.facetshelf.com/) |
 | Accounts, billing, copyright, business | https://www.facetshelf.com/contact |
 
 **Before filing, please search the [existing issues](https://github.com/facetshelf/feedback/issues?q=is%3Aissue)** — someone may have hit the same thing.
@@ -72,6 +72,7 @@ Feature requests are recorded and read, but **they are not a schedule or a promi
 ## Links
 
 - Website — https://www.facetshelf.com
+- [FacetShelf Help Center](https://help.facetshelf.com/)
 - [Privacy Policy](https://www.facetshelf.com/privacy)
 - [Terms of Service](https://www.facetshelf.com/terms)
 - [Copyright & Takedown](https://www.facetshelf.com/copyright)

@@ -43,7 +43,7 @@ English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Français �
 | 报告一个 bug | [提交 bug 报告](https://github.com/facetshelf/feedback/issues/new?template=bug_report.yml) |
 | 提一个功能建议 | [提交功能建议](https://github.com/facetshelf/feedback/issues/new?template=feature_request.yml) |
 | 报告**安全问题** | 先看 [SECURITY.md](SECURITY.md) —— **不要**开公开 issue |
-| 问怎么用 | 先看 [docs/faq.md](docs/faq.md) |
+| 问怎么用 | 先看 [FacetShelf 帮助中心](https://help.facetshelf.com/) |
 | 账号、付费、版权、商务 | https://www.facetshelf.com/contact |
 
 **提交前请先搜一下[已有 issue](https://github.com/facetshelf/feedback/issues?q=is%3Aissue)**，可能有人遇到过同样的问题。
@@ -72,6 +72,7 @@ English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Français �
 ## 相关链接
 
 - 官网 — https://www.facetshelf.com
+- [FacetShelf 帮助中心](https://help.facetshelf.com/)
 - [隐私政策](https://www.facetshelf.com/privacy)
 - [服务条款](https://www.facetshelf.com/terms)
 - [版权与下架](https://www.facetshelf.com/copyright)
