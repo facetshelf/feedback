@@ -9,6 +9,8 @@
 
 **Live site:** https://www.facetshelf.com · **Status:** Open beta
 
+![FacetShelf reader](assets/01-reader.png)
+
 ---
 
 ## What FacetShelf does
@@ -19,8 +21,12 @@ It has some ordinary features and some distinctive ones. If something is missing
 **A multilingual reading platform.**
 Translate a whole book into another language, translate as you read, or read both languages side by side in two parallel columns.
 
+![Bilingual reading — source and translation side by side](assets/02-bilingual.png)
+
 **An AI-assisted reading system.**
 Ask questions about a book and get answers built from a search over that book's own text. Every answer carries an anchor back to the original passage, so you can jump there and verify it yourself.
+
+![AI answers anchored to the original passage](assets/03-ai-anchor.png)
 
 ---
 
