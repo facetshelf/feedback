@@ -9,7 +9,7 @@
 
 **在线地址：** https://www.facetshelf.com · **状态：** 公开测试（open beta）
 
-![FacetShelf 阅读器](assets/01-reader.png)
+<a href="assets/01-reader.png"><img src="assets/01-reader.png" alt="FacetShelf 阅读器"></a>
 
 ---
 
@@ -21,12 +21,12 @@
 **一个多语言阅读平台。**
 可以把整本书翻译成另一种语言，也可以边读边译，或者左右两栏对照阅读。
 
-![双语对照阅读——原文与译文左右分栏](assets/02-bilingual.png)
+<a href="assets/02-bilingual.png"><img src="assets/02-bilingual.png" alt="双语对照阅读——原文与译文左右分栏"></a>
 
 **一个 AI 辅助阅读系统。**
 针对这本书的内容提问，答案来自对本书正文的检索；每条答案都带有指向原文的锚点，可以直接跳过去核对。
 
-![带原文锚点的 AI 回答](assets/03-ai-anchor.png)
+<a href="assets/03-ai-anchor.png"><img src="assets/03-ai-anchor.png" alt="带原文锚点的 AI 回答"></a>
 
 ---
 
