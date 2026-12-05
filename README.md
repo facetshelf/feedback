@@ -18,6 +18,8 @@
 **An e-book reader.**
 It has some ordinary features and some distinctive ones. If something is missing, tell us — that is what this repository is for.
 
+<a href="assets/04-shelf.png"><img src="assets/04-shelf.png" alt="Bookshelf with categories, tags and multiple sources"></a>
+
 **A multilingual reading platform.**
 Translate a whole book into another language, translate as you read, or read both languages side by side in two parallel columns.
 
